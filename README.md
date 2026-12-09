@@ -33,7 +33,7 @@
 - 🏗️ 5+ years of backend engineering experience with **Laravel, Symfony, Python & Go**
 - 🎓 Pursuing a Master's in Applied Computer Science at **Vrije Universiteit Brussel (VUB)**
 - 🌱 Currently deepening my knowledge of **RUST, Kubernetes, Terraform, SRE practices & distributed systems**
-- 📦 Maintainer of [**Blade File Iconify**](https://packagist.org/packages/shakilahmmed/blade-file-iconify), an open-source PHP package for easily make use of Iconify in Laravel Blade views.
+- 📦 Maintainer of [**Blade File Iconify**](https://packagist.org/packages/shakilahmmed/blade-file-iconify), an open-source Laravel package for easily make use of Iconify in Laravel Blade views.
 - 🇧🇪 Based in **Belgium**
 - 💬 Ask me about **Laravel, backend architecture, RAG & system design**
 
