@@ -32,7 +32,7 @@
 - 🛡️ Focused on making AI reliable in multi-tenant SaaS environments through data isolation, cost-aware model usage, evaluation, and observability
 - 🏗️ 5+ years of backend engineering experience with **Laravel, Symfony, Python & Go**
 - 🎓 Pursuing a Master's in Applied Computer Science at **Vrije Universiteit Brussel (VUB)**
-- 🌱 Currently deepening my knowledge of **Kubernetes, Terraform, SRE practices & distributed systems**
+- 🌱 Currently deepening my knowledge of **RUST, Kubernetes, Terraform, SRE practices & distributed systems**
 - 📦 Maintainer of [**Path**](https://packagist.org/packages/shakil-ahmmed/path), an open-source PHP package for Bangladesh location data
 - 🇧🇪 Based in **Belgium**
 - 💬 Ask me about **Laravel, backend architecture, RAG & system design**
@@ -67,7 +67,7 @@
 ### 🎯 Currently Exploring
 
 ```text
-Backend       → Go · Distributed Systems
+Backend       → RUST · Distributed Systems
 AI            → Production RAG · LLM Evaluation · Agentic Systems
 Platform      → Kubernetes · Terraform · SRE Practices
 ```
