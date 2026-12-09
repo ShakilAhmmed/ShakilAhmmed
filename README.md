@@ -35,7 +35,7 @@
 - 🌱 Currently deepening my knowledge of **RUST, Kubernetes, Terraform, SRE practices & distributed systems**
 - 📦 Maintainer of [**Blade File Iconify**](https://packagist.org/packages/shakilahmmed/blade-file-iconify), an open-source Laravel package for easily make use of Iconify in Laravel Blade views.
 - 🇧🇪 Based in **Belgium**
-- 💬 Ask me about **Laravel, backend architecture, RAG & system design**
+- 💬 Ask me about **RAG , LLMOPs, Laravel, Backend architecture, Distributed Systems & System design**
 
 ---
 
